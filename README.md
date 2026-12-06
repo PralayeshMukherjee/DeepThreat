@@ -1,9 +1,10 @@
 # 🛡️ DeepThreat – Smart Cybersecurity Platform
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-green)](https://deepthreat.vercel.app/)  
-**Version:** 1.0 (Stable but still under development)
+**Version:** 1.0 (Stable)
+**Version:** 2.0 (Ongoing/Under-development)
 
---------------------
+----------------
 
 ## 🚀 About DeepThreat
 **DeepThreat** is an advanced **cybersecurity web platform** that helps users stay safe from online threats by scanning URLs and documents in real time.  
@@ -34,7 +35,7 @@ It uses **custom-built algorithms** along with trusted **third-party APIs** that
 - Modern **React (Vite) + TailwindCSS** frontend  
 - Smooth dashboard with **charts & reports**  
 
----
+------
 
 ## 🛠️ Tech Stack
 - **Frontend:** React (Vite), Tailwind CSS  
@@ -43,7 +44,7 @@ It uses **custom-built algorithms** along with trusted **third-party APIs** that
 - **Security:** OAuth 2.0, JWT  
 - **Other Tools:** Third-party safe APIs for malware scanning  
 
----
+------
 
 ## 📊 How It Works
 1. **Enter a URL** → Get instant classification (**Safe / Suspicious / Malicious**)  
